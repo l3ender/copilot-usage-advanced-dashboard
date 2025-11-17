@@ -24,7 +24,7 @@ module storageAccount 'br/public:avm/res/storage/storage-account:0.18.2' = {
       keyVaultResourceId: keyVaultResourceId
       accessKey1Name: accessKey1Name
     }
-    publicNetworkAccess: 'Enabled'
+    publicNetworkAccess: 'Disabled'
     networkAcls: {
       bypass: 'AzureServices'
       defaultAction: 'Deny'
@@ -66,6 +66,11 @@ module storageAccount 'br/public:avm/res/storage/storage-account:0.18.2' = {
     }
     // The NFS protocol does not support encryption and relies on network-level security. This setting must be disabled for NFS to work.
     supportsHttpsTrafficOnly: false
+    requireInfrastructureEncryption: true
+    minimumTlsVersion: 'TLS1_2'
+    allowBlobPublicAccess: false
+    allowSharedKeyAccess: false
+    allowedCopyScope: 'AAD'
   }
 }
 

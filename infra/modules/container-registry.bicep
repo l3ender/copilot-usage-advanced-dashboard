@@ -13,7 +13,8 @@ module containerRegistry 'br/public:avm/res/container-registry/registry:0.1.1' =
     name: '${abbrs.containerRegistryRegistries}${resourceToken}'
     location: location
     tags: tags
-    publicNetworkAccess: 'Enabled'
+    acrSku: 'Premium'
+    publicNetworkAccess: 'Disabled'
     roleAssignments: doRoleAssignments ? [
       {
         principalId: principalId
