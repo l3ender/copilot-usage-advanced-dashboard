@@ -20,7 +20,6 @@ module containerAppsEnvironment 'br/public:avm/res/app/managed-environment:0.10.
     location: location
     zoneRedundant: false
     storages: storages
-    publicNetworkAccess: publicNetworkAccess
     infrastructureSubnetId: infrastructureSubnetId
     workloadProfiles: [
       {
@@ -39,6 +38,7 @@ module containerAppsEnvironment 'br/public:avm/res/app/managed-environment:0.10.
         destinations: ['appInsights']
       }
     }
+    internal: true
   }
 }
 
